@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>響 -KYOU- Academy | 技術には自信があるのに、なぜか売上が安定しないあなたへ。</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+* {margin: 0;padding: 0;box-sizing: border-box;}
+body {font-family: 'Zen Kaku Gothic New', sans-serif;line-height: 2;color: #2C3E50;background: #fff;}
+.hero {background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%);color: #fff;text-align: center;padding: 100px 20px 80px;}
+.hero h1 {font-family: 'Noto Serif JP', serif;font-size: 2.2rem;font-weight: 700;margin-bottom: 30px;line-height: 1.8;word-break: keep-all;}
+.hero p {font-size: 1.2rem;font-weight: 300;line-height: 2;margin-top: 20px;}
+section {max-width: 900px;margin: 0 auto;padding: 80px 20px;}
+h2 {font-family: 'Noto Serif JP', serif;font-size: 2rem;font-weight: 700;text-align: center;margin-bottom: 40px;color: #2C3E50;}
+.problem-list {background: #F8F9FA;padding: 60px 20px;}
+.problem-list ul {list-style: none;max-width: 700px;margin: 0 auto;}
+.problem-list li {font-size: 1.15rem;padding: 20px 0;padding-left: 40px;position: relative;line-height: 2;}
+.problem-list li:before {content: "●";position: absolute;left: 0;color: #D4AF37;font-size: 1.5rem;}
+.highlight-box {background: #FFF9E6;border-left: 5px solid #D4AF37;padding: 40px;margin: 60px auto;max-width: 800px;font-size: 1.3rem;font-weight: 600;line-height: 2.2;color: #2C3E50;text-align: center;}
+.vision {background: #F0F4F8;padding: 80px 20px;}
+.vision ul {list-style: none;max-width: 700px;margin: 40px auto 0;}
+.vision li {font-size: 1.15rem;padding: 15px 0;padding-left: 40px;position: relative;line-height: 2;}
+.vision li:before {content: "✓";position: absolute;left: 0;color: #27AE60;font-size: 1.5rem;font-weight: 700;}
+.program {background: #fff;}
+.program-grid {display: grid;grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));gap: 40px;margin-top: 60px;}
+.program-item {background: #F8F9FA;padding: 40px;border-radius: 10px;text-align: center;}
+.program-item h3 {font-size: 1.4rem;font-weight: 700;margin-bottom: 20px;color: #2C3E50;}
+.program-item p {font-size: 1.05rem;line-height: 2;color: #555;}
+.instructor {background: #F8F9FA;padding: 80px 20px;}
+.instructor-content {display: flex;flex-direction: column;align-items: center;gap: 40px;max-width: 800px;margin: 0 auto;}
+.instructor-image {width: 300px;height: 300px;border-radius: 50%;overflow: hidden;box-shadow: 0 10px 30px rgba(0,0,0,0.15);}
+.instructor-image img {width: 100%;height: 100%;object-fit: cover;}
+.instructor-bio {text-align: center;}
+.instructor-bio h3 {font-size: 1.8rem;font-weight: 700;margin-bottom: 30px;color: #2C3E50;}
+.instructor-bio p {font-size: 1.1rem;line-height: 2.2;margin-bottom: 20px;text-align: center;}
+.results {background: #fff;}
+.fit {background: #2C3E50;color: #fff;padding: 80px 20px;}
+.fit h2 {color: #fff;}
+.fit-grid {display: grid;grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));gap: 40px;margin-top: 60px;}
+.fit-box {background: rgba(255,255,255,0.1);padding: 40px;border-radius: 10px;}
+.fit-box h3 {font-size: 1.4rem;font-weight: 700;margin-bottom: 20px;color: #D4AF37;}
+.fit-box ul {list-style: none;}
+.fit-box li {padding: 10px 0;padding-left: 30px;position: relative;line-height: 2;}
+.fit-box li:before {content: "✓";position: absolute;left: 0;color: #D4AF37;font-weight: 700;}
+.cta {background: linear-gradient(135deg, #D4AF37 0%, #C0A030 100%);color: #fff;text-align: center;padding: 100px 20px;}
+.cta h2 {color: #fff;font-size: 2.5rem;margin-bottom: 40px;}
+.cta-button {display: inline-block;background: #2C3E50;color: #fff;padding: 25px 60px;font-size: 1.3rem;font-weight: 700;text-decoration: none;border-radius: 50px;box-shadow: 0 10px 30px rgba(0,0,0,0.3);transition: all 0.3s ease;margin-top: 40px;}
+.cta-button:hover {background: #1A252F;transform: translateY(-5px);box-shadow: 0 15px 40px rgba(0,0,0,0.4);}
+.urgency {background: #C0A030;color: #fff;padding: 80px 20px;text-align: center;}
+.urgency h2 {color: #fff;font-size: 2rem;margin-bottom: 40px;}
+.urgency p {font-size: 1.3rem;font-weight: 600;line-height: 2.2;max-width: 700px;margin: 20px auto;}
+.disclaimer {background: #FFF9E6;padding: 40px;margin: 40px auto;max-width: 800px;border-left: 5px solid #D4AF37;font-size: 1.2rem;font-weight: 600;line-height: 2.2;color: #2C3E50;text-align: center;}
+footer {background: #2C3E50;color: #fff;text-align: center;padding: 40px 20px;font-size: 0.9rem;}
+@media (max-width: 768px) {
+  .hero h1 {font-size: 1.8rem;}
+  h2 {font-size: 1.6rem;}
+  .instructor-content {flex-direction: column;}
+  .instructor-image {width: 250px;height: 250px;}
+  .cta h2 {font-size: 1.8rem;}
+  .cta-button {padding: 20px 40px;font-size: 1.1rem;}
+}
+</style>
+</head>
+<body>
+<section class="hero">
+  <h1>技術には自信があるのに、なぜか売上が安定しないあなたへ。</h1>
+  <p>予約表を見るたびに、<br>少しだけ不安になること、ありませんか？</p>
+</section>
+<section class="problem-list">
+  <h2>こんな状態になっていませんか？</h2>
+  <ul>
+    <li>初回は喜ばれるのに、次につながらない</li>
+    <li>値引きや新規集客に頼ってしまう</li>
+    <li>単価を上げたいけど怖い</li>
+    <li>リピートを増やしたいけど、何をすればいいかわからない</li>
+  </ul>
+  <div class="highlight-box">
+    もし一つでも当てはまるなら<br><br>
+    それはあなたの技術の問題ではありません。
+  </div>
+  <h2 style="margin-top:80px;">問題は「売り方」でもありません</h2>
+  <p style="text-align:center; font-size:1.2rem; margin-top:30px; line-height:2.2;">
+    多くの方が勘違いしています。<br><br>
+    売れないのは<br>
+    トークが下手だからでも<br>
+    技術が足りないからでもない。
+  </p>
+  <div class="highlight-box">
+    👉 "関係性の作り方"が<br>整っていないだけです。
+  </div>
+</section>
+<section class="vision">
+  <h2>想像してみてください</h2>
+  <ul>
+    <li>予約表が自然と埋まっていく</li>
+    <li>値引きせずに選ばれる</li>
+    <li>単価を上げても納得してもらえる</li>
+    <li>「次はいつ予約できますか?」と自然に聞かれる</li>
+    <li>お客様が友人を紹介してくれる</li>
+    <li>売上だけじゃなく、自分の価値に自信が持てる</li>
+  </ul>
+  <p style="text-align:center; font-size:1.3rem; margin-top:60px; font-weight:600; line-height:2.2;">
+    これは夢物語ではありません。<br><br>
+    正しい「選ばれる設計」を学べば、<br>
+    誰でも再現できます。
+  </p>
+</section>
+<section class="program">
+  <h2>6ヶ月かけて<br>無意識レベルまで落とし込みます</h2>
+  <div class="program-grid">
+    <div class="program-item">
+      <h3>✓ 初回接客の型</h3>
+      <p>次回予約率80%超を実現する、再現性のある初回設計</p>
+    </div>
+    <div class="program-item">
+      <h3>✓ 信頼関係の作り方</h3>
+      <p>売らなくても「あなたから受けたい」と思ってもらえる状態の作り方</p>
+    </div>
+    <div class="program-item">
+      <h3>✓ 売らずに選ばれる会話</h3>
+      <p>押し売り感ゼロで、自然に次回予約・物販購入につながる導線</p>
+    </div>
+    <div class="program-item">
+      <h3>✓ 自然にリピートにつながる導線</h3>
+      <p>お客様が「また来たい」と思う仕組みを無意識レベルで実践</p>
+    </div>
+  </div>
+  <p style="text-align:center; font-size:1.2rem; margin-top:60px; font-weight:600; line-height:2.2;">
+    これらを無意識レベルまで<br>落とし込みます。
+  </p>
+</section>
+<section class="program">
+  <h2>他との違い</h2>
+  <p style="text-align:center; font-size:1.2rem; margin-top:30px; line-height:2.2;">
+    多くのスクールは<br>
+    「テクニック」を教えます。<br><br>
+    でもそれだけでは<br>
+    結果は出ません。<br><br>
+    このプログラムは<br>
+    「状態」と「設計」に着目します。
+  </p>
+  <div class="highlight-box">
+    実はこれ、特別な才能じゃありません<br><br>
+    再現できます。<br><br>
+    必要なのはたった一つ<br><br>
+    👉 "選ばれ続ける設計"
+  </div>
+  <p style="text-align:center; font-size:1.2rem; margin-top:60px; line-height:2.2;">
+    技術は、もうある。<br><br>
+    足りないのは<br>
+    「安心して選ばれる状態を作ること」
+  </p>
+</section>
+<section class="instructor">
+  <h2>なぜこのプログラムを作ったのか</h2>
+  <div class="instructor-content">
+    <div class="instructor-image">
+      <img src="https://www.genspark.ai/api/files/s/FRM1RC5J?token=Z0FBQUFBQnB2LWduTFdIWWdWR2Vsc0VQMzl5bHRHVXZEWFhLaENaUGE2SG5kQ3E2ZHpPZXRhbXNaRnNjWXZjNUswNDZhczVxd2FYWU1KVlU5Vlhoc2ZiMWs1Tlp4OEVEbUFkYld3TmR5QUJ2YUlFY0xuZWZyaFhzZkhJdnRQd3I3X2dNOHEzZGp0SUdWcWtqRmRqSlVycHhjUjlQQXBIWklKOHV0QWV5VmJKODcwSDBsdGZ2bThHWUFjcVItVUZoSmNRMWNUZ21EajhaaGpGUzVEWDFCNVdVMWNkbHdHeExGaV82ZDFPODRyeXpVZVVFNGQ1R21zRUI1V0RRbjM4NzFGMTlCZVd6TGFCbUpBa1RNYjNpdVU4MVhKOXRSUmd6Q3c9PQ" alt="講師 響 -KYOU-">
+    </div>
+    <div class="instructor-bio">
+      <h3>響 -KYOU-</h3>
+      <p>現場でこんな声を<br>たくさん聞いてきました。</p>
+      <p>「技術はあるのに続かない」<br>「売ろうとすると引かれる」</p>
+      <p>頑張っているのに<br>自信だけ削れていく姿を見るのが悔しかった。</p>
+      <p>問題はスキルではなく<br>「在り方」でした。</p>
+      <p>だからこのプログラムがあります。</p>
+    </div>
+  </div>
+</section>
+<section class="results">
+  <h2>この6ヶ月で手に入るもの</h2>
+  <ul style="max-width:700px; margin:40px auto 0; list-style:none;">
+    <li style="padding:15px 0; padding-left:40px; position:relative; line-height:2;">
+      <span style="position:absolute; left:0; color:#27AE60; font-size:1.5rem; font-weight:700;">✓</span>
+      リピート率80%超の再現性
+    </li>
+    <li style="padding:15px 0; padding-left:40px; position:relative; line-height:2;">
+      <span style="position:absolute; left:0; color:#27AE60; font-size:1.5rem; font-weight:700;">✓</span>
+      値引きせずに選ばれる自信
+    </li>
+    <li style="padding:15px 0; padding-left:40px; position:relative; line-height:2;">
+      <span style="position:absolute; left:0; color:#27AE60; font-size:1.5rem; font-weight:700;">✓</span>
+      お客様から「次はいつ?」と聞かれる状態
+    </li>
+    <li style="padding:15px 0; padding-left:40px; position:relative; line-height:2;">
+      <span style="position:absolute; left:0; color:#27AE60; font-size:1.5rem; font-weight:700;">✓</span>
+      紹介が自然に生まれる関係性
+    </li>
+    <li style="padding:15px 0; padding-left:40px; position:relative; line-height:2;">
+      <span style="position:absolute; left:0; color:#27AE60; font-size:1.5rem; font-weight:700;">✓</span>
+      自分の価値に自信を持てる状態
+    </li>
+  </ul>
+  <p style="text-align:center; font-size:1.1rem; margin-top:60px; line-height:2;">
+    <strong>期間:</strong> 6ヶ月（月2回のセッション）<br>
+    <strong>形式:</strong> オンライン + 個別フォロー<br>
+    <strong>募集人数:</strong> 【3〜5名】のみの募集
+  </p>
+</section>
+<section class="fit">
+  <h2>このプログラムに向いている人</h2>
+  <div class="fit-grid">
+    <div class="fit-box">
+      <h3>✓ こんな方におすすめ</h3>
+      <ul>
+        <li>本気で変わりたいと思っている</li>
+        <li>「選ばれるサロン」を作りたい</li>
+        <li>自分の価値を信じている</li>
+        <li>6ヶ月、本気でコミットできる</li>
+      </ul>
+    </div>
+    <div class="fit-box">
+      <h3>✗ こんな方には不向きです</h3>
+      <ul>
+        <li>すぐ結果が欲しい</li>
+        <li>テクニックだけ知りたい</li>
+        <li>自分と向き合う気がない</li>
+        <li>中途半端な気持ちで参加したい</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="urgency">
+  <h2>最後に</h2>
+  <p>このまま何も変えなければ</p>
+  <p style="font-size:1.5rem; font-weight:700; margin:30px auto;">半年後も<br>同じ悩みを繰り返している<br>可能性が高いです。</p>
+  <p style="margin-top:40px;">変わる人は</p>
+  <p>「そのうち」ではなく<br>「今」と決めた人です。</p>
+</section>
+<section class="cta">
+  <div class="disclaimer">
+    正直にお伝えします。<br><br>
+    このプログラムは<br>誰でも受けてほしいわけではありません。<br><br>
+    中途半端な気持ちの方には<br>おすすめしません。
+  </div>
+  <h2>個別選考セッションに申し込む</h2>
+  <p style="font-size:1.2rem; margin-top:20px; line-height:2.2;">
+    まずは無料の個別相談で<br>あなたの現状と目指す未来を<br>聞かせてください。
+  </p>
+  <a href="https://lin.ee/W1eFGsC" class="cta-button">LINE公式アカウントで相談する</a>
+  <p style="font-size:1rem; margin-top:40px; opacity:0.9;">
+    ※ メッセージに「相談希望」とお送りください。
+  </p>
+</section>
+<footer>
+  <p>&copy; 2025 響 -KYOU- Academy. All rights reserved.</p>
+</footer>
+</body>
+</html>
